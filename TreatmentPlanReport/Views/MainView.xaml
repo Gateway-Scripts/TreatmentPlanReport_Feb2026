@@ -5,13 +5,16 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TreatmentPlanReport.Views"
         mc:Ignorable="d"
-        Title="MainView" Height="450" Width="800">
+        Title="MainView" Height="900" Width="800">
     <Grid>
         <StackPanel>
             <TextBlock Text="Patient Info" FontWeight="Bold" FontSize="14" Margin="5"/>
             <local:PatientView Margin="10" DataContext="{Binding PatientViewModel}"/>
             <TextBlock Text="Plan Info" FontWeight="Bold" FontSize="14" Margin="5"/>
             <local:PlanView Margin="10" DataContext="{Binding PlanViewModel}"/>
+            <!--<TextBlock Text="CT Info" FontWeight="Bold" FontSize="14" Margin="5"/>-->
+            <local:CTImageView Margin="10" DataContext="{Binding CTImageViewModel}"/>
+            <local:PatientShiftView Margin="10" DataContext="{Binding PatientShiftViewModel}"/>
         </StackPanel>
     </Grid>
 </Window>

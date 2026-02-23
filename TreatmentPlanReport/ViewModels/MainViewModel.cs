@@ -13,9 +13,13 @@ namespace TreatmentPlanReport.ViewModels
         {
             PatientViewModel = new PatientViewModel(patient);
             PlanViewModel = new PlanViewModel(plan);
+            CTImageViewModel = new CTImageViewModel(plan.StructureSet.Image);
+            PatientShiftViewModel = new PatientShiftViewModel(plan);
         }
 
         public PatientViewModel PatientViewModel { get; }
         public PlanViewModel PlanViewModel { get; }
+        public CTImageViewModel CTImageViewModel { get; }
+        public PatientShiftViewModel PatientShiftViewModel { get; }
     }
 }
