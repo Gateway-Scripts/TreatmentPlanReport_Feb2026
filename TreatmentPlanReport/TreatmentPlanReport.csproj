@@ -24,6 +24,7 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -68,15 +69,20 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Converters\PatientShiftConverter.cs" />
+    <Compile Include="Models\FieldModel.cs" />
     <Compile Include="Models\PatientShiftModel.cs" />
     <Compile Include="Models\ShiftDirectionEnum.cs" />
     <Compile Include="ViewModels\CTImageViewModel.cs" />
+    <Compile Include="ViewModels\FieldViewModel.cs" />
     <Compile Include="ViewModels\MainViewModel.cs" />
     <Compile Include="ViewModels\PatientShiftViewModel.cs" />
     <Compile Include="ViewModels\PatientViewModel.cs" />
     <Compile Include="ViewModels\PlanViewModel.cs" />
     <Compile Include="Views\CTImageView.xaml.cs">
       <DependentUpon>CTImageView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\FieldDetailsView.xaml.cs">
+      <DependentUpon>FieldDetailsView.xaml</DependentUpon>
     </Compile>
     <Compile Include="Views\MainView.xaml.cs">
       <DependentUpon>MainView.xaml</DependentUpon>
@@ -139,6 +145,10 @@
   </ItemGroup>
   <ItemGroup>
     <Page Include="Views\CTImageView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\FieldDetailsView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
