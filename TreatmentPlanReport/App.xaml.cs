@@ -48,7 +48,7 @@ namespace TreatmentPlanReport
                 //pv.DataContext = new PatientViewModel(patient);
                 //Crate my MainView and set the content to the patient view.
                 var mainView = new MainView();
-                mainView.DataContext = new MainViewModel(patient, plan);
+                mainView.DataContext = new MainViewModel(patient, plan, app.CurrentUser.Id);
                 //mainView.Content = pv;
                 //open the window
                 mainView.ShowDialog();
